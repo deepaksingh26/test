@@ -1,0 +1,13 @@
+body{
+  margin: 0%;
+  font-family:Arial, Helvetica, sans-serif,
+}
+
+code {
+  font-family: 'Times New Roman', Times, serif;
+}
+
+@font-face {
+  font-family: Arial, Helvetica, sans-serif;
+  src: url();
+}
