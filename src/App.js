@@ -2,6 +2,7 @@ import { Routes, Route, BrowserRouter } from 'react-router-dom';
 import { useEffect, useState } from 'react';
 import HeaderComponent from './component/Home/HeaderComponent';
 import InvoiceStatus from './component/InvoiceStatus/Invoicestatus';
+import AdminInvoiceStatus from './component/AdminInvoiceStatus';
 import NotFoundPage from './component/Home/NotFoundPage.js';
 import axios from 'axios';
 
@@ -43,9 +44,6 @@ function App() {
     fetchData();
   }, []);
 
-
-
-
   const redirectToLogin = async () => {
    // window.location.href = `${baseUrl}/login`;
   }
@@ -58,6 +56,7 @@ function App() {
           <Route path='/404' element={<NotFoundPage />} />
           {/* <Route path='/404' element={<InvoiceStatus vendorType={vendorType} token={token} loading={loading} />} /> */}
           <Route path='/' element={<InvoiceStatus vendorType={vendorType} token={token} loading={loading} />} />
+          <Route path='/admin' element={<AdminInvoiceStatus vendorType={vendorType} token={token} loading={loading} />} />
         </Routes>
       </div>
     </BrowserRouter>
